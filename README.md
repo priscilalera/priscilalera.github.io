@@ -6,12 +6,12 @@ Portfolio profesional de Priscila Lera, UX/UI Designer.
 
 Reúne seis casos de estudio:
 
-1. **Fullescabio**: diseño de una app móvil de e-commerce (UI Design).
-2. **Calmi**: diseño y prototipo de una app de acompañamiento emocional (prototipado).
-3. **Zombie Walk**: identidad visual para un evento (branding).
+1. **Viajemos**: rediseño UX/UI de una app de carpool universitario, del research al hi-fi, guiando a Claude en Figma (UX/UI).
+2. **Fullescabio**: diseño de una app móvil de e-commerce (UI Design).
+3. **Calmi**: diseño y prototipo de una app de acompañamiento emocional (prototipado).
 4. **Burger Company**: diseño y desarrollo de un sitio web responsive (desarrollo web).
-5. **Atalaya**: propuesta de estrategia de marketing digital para una marca real, en equipo (marketing digital).
-6. **Viajemos**: rediseño UX/UI de una app de carpool universitario, del research al hi-fi, dirigido con IA (UX/UI).
+5. **Zombie Walk**: identidad visual para un evento (branding).
+6. **Atalaya**: propuesta de estrategia de marketing digital para una marca real, en equipo (marketing digital).
 
 ## Tecnologías
 

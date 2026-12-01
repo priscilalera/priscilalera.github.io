@@ -80,6 +80,12 @@
   .vt-title-zombie {
     view-transition-name: title-zombie;
   }
+  .vt-visual-viajemos {
+    view-transition-name: visual-viajemos;
+  }
+  .vt-title-viajemos {
+    view-transition-name: title-viajemos;
+  }
   ::view-transition-group(*) {
     animation-duration: 600ms;
     animation-timing-function: var(--ease-in-out);
