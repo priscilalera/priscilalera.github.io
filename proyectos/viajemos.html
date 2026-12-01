@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Viajemos — Caso de estudio · Priscila Lera</title>
+    <meta name="description" content="Viajemos: rediseño UX/UI de una app de carpool universitario, del lado del pasajero. Del research existente al hi-fi, con evaluación heurística, Design System y prototipo, guiando a Claude con prompts." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Viajemos — Caso de estudio · Priscila Lera" />
+    <meta property="og:description" content="Rediseño UX/UI de una app de carpool universitario: del research existente al hi‑fi, guiando a Claude con prompts en Figma." />
+    <meta property="og:image" content="https://priscilalera.github.io/assets/img/viajemos/portada.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://priscilalera.github.io/assets/img/viajemos/portada.jpg" />
+    <meta name="theme-color" content="#F3F3F3" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Instrument+Sans:wght@400..700&display=swap" />
+
+    <link rel="stylesheet" href="../css/tokens.css?v=2" />
+    <link rel="stylesheet" href="../css/base.css?v=2" />
+    <link rel="stylesheet" href="../css/components.css?v=2" />
+    <link rel="stylesheet" href="../css/motion.css?v=2" />
+    <link rel="stylesheet" href="../css/case.css?v=2" />
+
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script src="../js/main.js?v=2" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <div class="container site-header__inner">
+        <a class="brand" href="../index.html">
+          <svg class="brand__logo" viewBox="7 7 86 86" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="miter" stroke-miterlimit="20" aria-hidden="true" focusable="false"><defs><clipPath id="brand-clip"><rect x="7" y="7" width="86" height="86" /></clipPath></defs><g clip-path="url(#brand-clip)"><path d="M50 90 L90 10 V90 H10 V10 Z" /><path d="M10 10 H35 A20 20 0 0 1 35 50 H10" /></g></svg>
+          <span class="brand__name">Priscila Lera</span>
+          <span class="brand__role mono">UX/UI Designer</span>
+        </a>
+        <button class="nav-toggle mono" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <span class="nav-toggle__label">Menú</span>
+          <span class="nav-toggle__icon" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+          <ul>
+            <li><a class="is-active" aria-current="true" href="index.html"><span class="site-nav__num">01</span><span class="site-nav__label">Proyectos</span></a></li>
+            <li><a href="../index.html#sobre-mi"><span class="site-nav__num">02</span><span class="site-nav__label">Sobre mí</span></a></li>
+            <li><a href="../index.html#herramientas"><span class="site-nav__num">03</span><span class="site-nav__label">Herramientas</span></a></li>
+            <li><a href="../index.html#trayectoria"><span class="site-nav__num">04</span><span class="site-nav__label">Trayectoria</span></a></li>
+            <li><a class="site-nav__cta" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <article>
+        <!-- ============================ HERO ============================ -->
+        <header class="case-hero" data-lienzo>
+          <div class="container">
+            <div class="case-hero__top mono">
+              <a class="link-arrow" href="index.html"><span class="link-arrow__icon link-arrow__icon--back" aria-hidden="true">←</span><span class="link-arrow__label">Proyectos</span></a>
+              <span class="case-hero__meta">Caso 06 / 06 — UX/UI · Rediseño · App móvil</span>
+            </div>
+
+            <h1 class="case-hero__title">Viajemos</h1>
+
+            <div class="case-hero__intro">
+              <p class="case-hero__lead">
+                Rediseño UX/UI de una app de carpool universitario, del lado del pasajero. Retomé un proyecto grupal de 2024 y lo llevé del research existente al hi&#8209;fi, guiando a Claude con prompts en cada etapa: Claude propuso y yo definí las reglas, audité y decidí.
+              </p>
+              <div class="case-hero__actions">
+                <a class="btn btn--primary" href="https://www.figma.com/proto/FpnOr6d3F7II0eSXzuSGyo/Viajemos?node-id=6119-13688&amp;p=f&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=6119%3A13688&amp;show-proto-sidebar=1&amp;page-id=6089%3A10030" target="_blank" rel="noopener noreferrer">Ver prototipo <span class="btn__icon" aria-hidden="true">↗</span><span class="visually-hidden">(se abre en una pestaña nueva)</span></a>
+                <a class="btn" href="https://www.figma.com/design/FpnOr6d3F7II0eSXzuSGyo/Viajemos?node-id=6024-12055" target="_blank" rel="noopener noreferrer">Archivo en Figma <span class="btn__icon" aria-hidden="true">↗</span><span class="visually-hidden">(se abre en una pestaña nueva)</span></a>
+              </div>
+            </div>
+
+            <div class="case-cover" aria-hidden="true">
+              <div class="showcase showcase--viajemos">
+                <div class="showcase__bg"></div>
+                <div class="showcase__phone showcase__phone--a">
+                  <div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-inicio.jpg" alt="" width="618" height="1373" /></div>
+                </div>
+                <div class="showcase__phone showcase__phone--b">
+                  <div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-en-camino.jpg" alt="" width="618" height="1373" /></div>
+                </div>
+              </div>
+            </div>
+
+            <dl class="case-facts">
+              <div><dt class="mono">Rol</dt><dd>UX/UI Designer</dd></div>
+              <div><dt class="mono">Tipo</dt><dd>Rediseño individual de un proyecto grupal</dd></div>
+              <div><dt class="mono">Año</dt><dd>2024 · Rediseño 2026</dd></div>
+              <div><dt class="mono">Herramientas</dt><dd>Figma, Claude conectado a Figma</dd></div>
+              <div><dt class="mono">Equipo original</dt><dd>3 integrantes</dd></div>
+              <div><dt class="mono">Plataforma</dt><dd>Android</dd></div>
+            </dl>
+          </div>
+        </header>
+
+        <!-- ============================ CUERPO ============================ -->
+        <!-- Fuente: «Viajemos - Case study.md». El research es del equipo original
+             (lo hizo otra integrante): no agregar entrevistas ni datos nuevos. -->
+        <div class="container case-body">
+          <nav class="case-toc" aria-label="Secciones del caso">
+            <div class="case-toc__inner">
+              <p class="case-toc__title mono">Índice</p>
+              <ol role="list" data-toc>
+                <li><a href="#contexto"><span>01</span>Contexto</a></li>
+                <li><a href="#original"><span>02</span>Punto de partida</a></li>
+                <li><a href="#investigacion"><span>03</span>Investigación</a></li>
+                <li><a href="#arquitectura"><span>04</span>Arquitectura y flujos</a></li>
+                <li><a href="#antes-despues"><span>05</span>Antes y después</a></li>
+                <li><a href="#evaluacion"><span>06</span>Evaluación heurística</a></li>
+                <li><a href="#design-system"><span>07</span>Marca y Design System</a></li>
+                <li><a href="#hifi"><span>08</span>Hi-fi y prototipo</a></li>
+                <li><a href="#abierto"><span>09</span>Lo que queda abierto</a></li>
+              </ol>
+            </div>
+          </nav>
+
+          <div class="case-main">
+            <!-- 01 -->
+            <section class="case-section" id="contexto" aria-labelledby="t-contexto">
+              <p class="case-section__num mono">01</p>
+              <h2 class="case-section__title" id="t-contexto"><em>Contexto</em></h2>
+              <p class="case-section__text">
+                <strong>El proyecto original.</strong>
+                Viajemos es una app para compartir viajes entre estudiantes de una misma universidad. Nació como proyecto grupal del curso de UX/UI de Codo a Codo, en 2024.              </p>
+              <p class="case-section__text">
+                <strong>El equipo.</strong>
+                El research lo hizo otra integrante; yo trabajé la arquitectura, el mapa de sitio, las pantallas y el diseño visual, que compartíamos en equipo.
+              </p>
+              <p class="case-section__text">
+                <strong>El rediseño.</strong>
+                En noviembre de 2026 retomé el proyecto sola para rediseñar el lado del pasajero. Conservé solo el research; todo lo demás (arquitectura, flujos, pantallas, marca y Design System) lo hice de cero. El lado del conductor se muestra, pero sin interacción: no hay research de conductores.
+              </p>
+              <p class="case-section__text">
+                <strong>Claude + Figma.</strong>
+                El objetivo del rediseño fue demostrar que sé dirigir un proyecto con Claude conectado a Figma. Claude armó documentos, flujos, wireframes y el prototipo directamente en el archivo; yo puse las reglas desde el inicio: no inventar información, no cambiar las conclusiones del research y justificar cada decisión. Después aprobé, cambié o descarté cada propuesta.
+              </p>
+            </section>
+
+            <!-- 02 -->
+            <section class="case-section" id="original" aria-labelledby="t-original">
+              <p class="case-section__num mono">02 · 2024</p>
+              <h2 class="case-section__title" id="t-original">Punto de <em>partida</em></h2>
+              <p class="case-section__text">
+                La versión original mezclaba dos productos, el carpool y los viajes a pedido, y fallaba en tareas básicas. En el test de usabilidad con 5 personas, nadie logró calificar un viaje (0 de 5), 2 de 5 dudaron entre «Pedir ahora» y «Crear reserva» y varias quedaron atrapadas en «Mi perfil».
+              </p>
+              <div class="screens screens--fit" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-inicio.jpg" alt="Inicio de la versión original: viajes recurrentes y los botones «Crear reserva» y «Pedir ahora»" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Inicio · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-buscar.jpg" alt="Búsqueda de la versión original: un aviso de «En búsqueda de viaje compartido» y el botón Cancelar" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Buscar · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-calificar.jpg" alt="Calificación de la versión original: deslizadores para conductor y pasajero sobre el mapa y un comentario" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Calificar · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-perfil.jpg" alt="Perfil de la versión original: solo el nombre de la usuaria y la opción Salir" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Perfil · 2024</figcaption></figure>
+              </div>
+            </section>
+
+            <!-- 03 -->
+            <section class="case-section" id="investigacion" aria-labelledby="t-investigacion">
+              <p class="case-section__num mono">03</p>
+              <h2 class="case-section__title" id="t-investigacion"><em>Investigación</em></h2>
+              <p class="case-section__text">
+                El rediseño usa solo el research que ya existía, hecho por otra integrante del equipo original: una encuesta a 28 estudiantes, entrevistas a 5 estudiantes de 22 a 38 años, un focus group de 3 personas, un card sorting y el test de usabilidad de la versión original con 5 personas.
+              </p>
+              <p class="case-section__text">
+                Decidí no hacer entrevistas nuevas y resolver con esa documentación, sin cambiar sus conclusiones. Para no confundir evidencia con suposición, marqué cada decisión según su origen: lo que sale del research, lo que venía del producto original y lo que es una hipótesis nueva, que queda para validar.
+              </p>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/research-problematica.jpg" alt="Lámina del research original: la problemática de la movilidad universitaria en el turno noche, con el usuario, la solución y los objetivos" loading="lazy" width="1440" height="810" />
+                <figcaption class="annot">Problemática · research del equipo original</figcaption>
+              </figure>
+            </section>
+
+            <!-- 04 -->
+            <section class="case-section" id="arquitectura" aria-labelledby="t-arquitectura">
+              <p class="case-section__num mono">04 · 2026</p>
+              <h2 class="case-section__title" id="t-arquitectura">Arquitectura <em>y flujos</em></h2>
+              <p class="case-section__text">
+                Partiendo del card sorting, la navegación quedó en cuatro secciones fijas, siempre visibles: Inicio, Mis viajes, Mensajes y Perfil. Así se resolvió que las personas quedaran atrapadas en «Mi perfil». Sobre esa base definí seis flujos principales: registro, buscar y solicitar, ver si aceptaron, el día del viaje, calificar y cancelar.
+              </p>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/mapa-sitio-nuevo.jpg" alt="Mapa de sitio nuevo: Acceso fuera de la barra y las cuatro secciones Inicio, Mis viajes, Mensajes y Perfil con sus pantallas" loading="lazy" width="1600" height="968" />
+                <figcaption class="annot">Mapa de sitio nuevo · en punteado, las pantallas agregadas como hipótesis</figcaption>
+              </figure>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/userflow-nuevo.jpg" alt="Userflow del pasajero, desde abrir la app hasta calificar, con las decisiones y los errores de cada paso" loading="lazy" width="1600" height="882" />
+                <figcaption class="annot">Userflow nuevo del pasajero</figcaption>
+              </figure>
+            </section>
+
+            <!-- 05 -->
+            <section class="case-section" id="antes-despues" aria-labelledby="t-antes-despues">
+              <p class="case-section__num mono">05 · 2024 → 2026</p>
+              <h2 class="case-section__title" id="t-antes-despues">Antes <em>y después</em></h2>
+              <p class="case-section__text">
+                Armé los wireframes low-fi por flujo, con la versión original al lado de la nueva. Antes de pasar al hi-fi hice mi propia auditoría, flujo por flujo: revisé cada decisión nueva y la aprobé, la cambié o la descarté.
+              </p>
+              <div class="screens screens--fit" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-inicio.jpg" alt="Inicio original con dos botones que compiten" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Inicio · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/lowfi-inicio.jpg" alt="Inicio low-fi: la pregunta «¿A dónde vas?», un solo botón «Buscar viaje» y el próximo viaje" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Inicio · low-fi</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-buscar.jpg" alt="Búsqueda original: esperar a que aparezca una coincidencia" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Buscar · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/lowfi-buscar.jpg" alt="Búsqueda low-fi: ida o vuelta, desde, hasta con direcciones guardadas, día y hora de salida" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Buscar · low-fi</figcaption></figure>
+              </div>
+              <div class="screens screens--fit" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-calificar.jpg" alt="Calificación original con deslizadores" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Calificar · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/lowfi-calificar.jpg" alt="Calificación low-fi: estrellas para la conductora, comentario opcional y el enlace «Calificar más tarde»" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Calificar · low-fi</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/original-perfil.jpg" alt="Perfil original casi vacío" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Perfil · 2024</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/lowfi-perfil.jpg" alt="Perfil low-fi: calificaciones, direcciones, medios de pago, verificación, modo conductor y ayuda" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Perfil · low-fi</figcaption></figure>
+              </div>
+              <h3 class="flow-title">Decisiones clave de la auditoría</h3>
+              <p class="case-section__text">
+                <strong>Reabrí el pago.</strong>
+                La definición de producto que armó Claude decía «sin cobro en la app». La reabrí: así no había garantía de que el pasajero pagara (en el research, un entrevistado cuenta que una vez no aportó) y el producto se sentía poco serio. Ahora el medio de pago se elige al solicitar y se cobra al terminar el viaje.
+              </p>
+              <p class="case-section__text">
+                <strong>Separé al conductor del pasajero.</strong>
+                Una cuenta y dos interfaces, como el repartidor y el cliente en una app de delivery. Ofrecer viajes queda en «Modo conductor», dentro de Perfil.
+              </p>
+              <p class="case-section__text">
+                <strong>«Calificar más tarde».</strong>
+                Calificar era el problema más grave del original. En lugar de un pop-up al salir, propuse un botón para hacerlo después: no todo el mundo califica siempre. La calificación queda pendiente en Mis viajes.
+              </p>
+              <p class="case-section__text">
+                <strong>Una cancelación que se entiende apenas se ve.</strong>
+                En la confirmación solo se veían los botones, y cancelar a último momento era igual que cancelar con tiempo. La rediseñamos con Claude: la pregunta como título, el viaje en primer plano y un pop-up solo cuando hay consecuencias. La fricción es proporcional al riesgo.
+              </p>
+            </section>
+
+            <!-- 06 -->
+            <section class="case-section" id="evaluacion" aria-labelledby="t-evaluacion">
+              <p class="case-section__num mono">06</p>
+              <h2 class="case-section__title" id="t-evaluacion">Evaluación <em>heurística</em></h2>
+              <p class="case-section__text">
+                Como no hubo pruebas con usuarios, validé el prototipo con una evaluación heurística: las 10 heurísticas de Nielsen y el recorrido de las 7 tareas, en dos rondas.
+              </p>
+              <p class="case-section__text">
+                <strong>Ronda 1 · prototipo low-fi (48 pantallas).</strong>
+                45 hallazgos. Las 7 tareas se pueden completar y 43 hallazgos se corrigieron en el hi&#8209;fi.
+              </p>
+              <p class="case-section__text">
+                <strong>Ronda 2 · hi-fi (67 pantallas).</strong>
+                76 hallazgos: 75 quedaron resueltos y 1 sigue abierto. Además de las heurísticas, revisé jerarquía, tono, accesibilidad y coherencia con el research.
+              </p>
+              <p class="case-section__text">
+                <strong>Qué aporté yo.</strong>
+                En la ronda 1, 28 de los 45 hallazgos salieron de mi auditoría; en la ronda 2, 39 de 76.
+              </p>
+              <p class="case-section__text">
+                <strong>Un ejemplo: el color de los links.</strong>
+                El naranja de los links se confundía con el rojo de error y Claude propuso pasarlos a azul noche. Probé esa opción, un gris y un azul más claro: el azul noche se veía casi negro y el gris parecía un botón deshabilitado. Dejé los links en naranja, que es la marca, y usé el azul solo para el botón secundario cuando está al lado de uno rojo.
+              </p>
+              <h3 class="flow-title">Tres de los 5 hallazgos mayores de la ronda 2</h3>
+              <p class="case-section__text">
+                <strong>«Seguir mirando» llevaba al registro.</strong>
+                Los dos botones del aviso compartían destino; ahora cada uno tiene el suyo.
+              </p>
+              <p class="case-section__text">
+                <strong>«Ingresar» no llevaba a ninguna pantalla.</strong>
+                El inicio de sesión estaba en los wireframes, pero no había pasado al prototipo: sumé la pantalla Ingresar.
+              </p>
+              <p class="case-section__text">
+                <strong>Calificar era irreversible.</strong>
+                Si te equivocabas, solo quedaba escribir a Ayuda. Lo detecté yo: ahora la calificación se puede editar durante 24 horas desde el Historial y después queda fija.
+              </p>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/evaluacion-muestra.jpg" alt="Muestra de la evaluación heurística: los números de la ronda 1 (45 hallazgos, 7 de 7 tareas completas) y ocho hallazgos de la tabla, de E16 a E23, con su heurística, pantalla, problema y severidad" loading="lazy" width="1480" height="784" />
+                <figcaption class="annot">Una muestra de la ronda 1 · la tabla completa está en Figma</figcaption>
+              </figure>
+            </section>
+
+            <!-- 07 -->
+            <section class="case-section" id="design-system" aria-labelledby="t-ds">
+              <p class="case-section__num mono">07 · 2026</p>
+              <h2 class="case-section__title" id="t-ds">Marca y <em>Design System</em></h2>
+              <p class="case-section__text">
+                <strong>Marca.</strong>
+                Elegí la dirección «viaje entre pares»: cálida, confiable (sobre todo de noche), clara y justa con el dinero. Comparé 5 tipografías y elegí DM Sans. El color sigue un reparto 60-30-10: crema y blanco de fondo, azul noche en los encabezados y naranja solo para lo que se toca.
+              </p>
+              <p class="case-section__text">
+                <strong>Design System.</strong>
+                Fundamentos (color, tipografía, espaciado, formas, sombras, íconos y accesibilidad) y 51 componentes, cada uno con una ficha: para qué sirve, cuándo no usarlo, variantes y en qué pantallas aparece. Los colores son variables nombradas por su rol, no por cómo se ven. Todos los textos pasan contraste AA y todo lo que se toca tiene un área de 48 px.
+              </p>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/ds-logo-versiones.jpg" alt="Logo de Viajemos en sus dos versiones (sobre azul noche y sobre blanco), el ícono de la app y sus reglas de uso" loading="lazy" width="1600" height="620" />
+                <figcaption class="annot">Logo · la V naranja es la marca</figcaption>
+              </figure>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/ds-color.jpg" alt="Paleta de color por rol: fondos y bordes, texto, acción, confianza y marca, cada color con su variable, su código y su uso" loading="lazy" width="1464" height="1046" />
+                <figcaption class="annot">Color · cada variable se nombra por lo que hace</figcaption>
+              </figure>
+              <figure class="case-media" data-reveal>
+                <img class="case-img" src="../assets/img/viajemos/ds-botones.jpg" alt="Componente Button: primario, secundario, terciario, destructivo y neutral, con sus estados normal, presionado, deshabilitado y cargando" loading="lazy" width="1464" height="496" />
+                <figcaption class="annot">Componente Button · tipos y estados</figcaption>
+              </figure>
+            </section>
+
+            <!-- 08 -->
+            <section class="case-section" id="hifi" aria-labelledby="t-hifi">
+              <p class="case-section__num mono">08 · 2026</p>
+              <h2 class="case-section__title" id="t-hifi">Hi-fi <em>y prototipo</em></h2>
+              <p class="case-section__text">
+                El hi-fi tiene 67 pantallas en Android, armadas solo con instancias del Design System, y un prototipo navegable con 12 puntos de inicio, uno por tarea y sus variantes. La revisión sumó pantallas que el low-fi no tenía, como el Splash, Ingresar y los estados de carga y de error.
+              </p>
+
+              <h3 class="flow-title">Acceso</h3>
+              <p class="case-section__text">Se puede mirar viajes sin cuenta; para solicitar uno hay que registrarse y verificar que sos estudiante.</p>
+              <div class="screens screens--fit screens--flow" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-splash.jpg" alt="Splash: el logo de Viajemos sobre azul noche" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Splash</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-bienvenida.jpg" alt="Bienvenida: «Volvé a casa con gente de tu facultad», con Crear cuenta y Buscar viajes sin cuenta" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Bienvenida</figcaption></figure>
+              </div>
+
+              <h3 class="flow-title">Buscar y solicitar</h3>
+              <p class="case-section__text">Una sola búsqueda de viajes, con direcciones frecuentes guardadas. Cada resultado es un conductor, y el aporte se ve antes de solicitar.</p>
+              <div class="screens screens--fit screens--flow" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-inicio.jpg" alt="Inicio: «¿A dónde vas?» con el botón Buscar viaje y el próximo viaje confirmado" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Inicio</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-buscar.jpg" alt="Buscar viaje: universidad de partida, destino, día y hora de salida en chips" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Buscar</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-resultados.jpg" alt="Resultados: tres conductores con horario, aporte, calificación y asientos libres" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Resultados</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-detalle.jpg" alt="Detalle del viaje: la conductora, el recorrido en el mapa y las paradas donde se puede bajar" loading="lazy" width="618" height="1754" /></div><figcaption class="annot">Detalle</figcaption></figure>
+              </div>
+
+              <h3 class="flow-title">El día del viaje y la calificación</h3>
+              <p class="case-section__text">Un chat grupal como principal, el auto identificado y la calificación al terminar, que también puede quedar pendiente.</p>
+              <div class="screens screens--fit screens--flow" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-en-camino.jpg" alt="Viaje en curso: la conductora a 6 minutos, el auto y la patente, el punto de encuentro y el chat del viaje" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">En camino</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-calificar.jpg" alt="Calificar el viaje: estrellas para la conductora, comentario y calificación opcional de los compañeros" loading="lazy" width="618" height="1682" /></div><figcaption class="annot">Calificar</figcaption></figure>
+              </div>
+
+              <h3 class="flow-title">Cancelar y perfil</h3>
+              <p class="case-section__text">La cancelación de último momento avisa su consecuencia antes de confirmar. El perfil reúne calificaciones, direcciones, pagos y verificación.</p>
+              <div class="screens screens--fit screens--flow" data-reveal data-reveal-stagger>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-cancelar.jpg" alt="Cancelar un viaje de último momento: el aviso explica la consecuencia, con Cancelar igual y Mantener el viaje" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Cancelar</figcaption></figure>
+                <figure><div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-perfil.jpg" alt="Perfil: calificación, comentarios recibidos, direcciones, medios de pago, verificación y modo conductor" loading="lazy" width="618" height="1373" /></div><figcaption class="annot">Perfil</figcaption></figure>
+              </div>
+
+              <div class="proto-cta" data-reveal>
+                <div class="proto-cta__text">
+                  <p class="proto-cta__eyebrow mono">Prototipo interactivo · Figma</p>
+                  <p class="proto-cta__title">Recorré la <em>app</em></p>
+                  <a class="btn btn--primary" href="https://www.figma.com/proto/FpnOr6d3F7II0eSXzuSGyo/Viajemos?node-id=6119-13688&amp;p=f&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=6119%3A13688&amp;show-proto-sidebar=1&amp;page-id=6089%3A10030" target="_blank" rel="noopener noreferrer">Ver prototipo <span class="btn__icon btn__icon--right" aria-hidden="true">↗</span><span class="visually-hidden">(se abre en una pestaña nueva)</span></a>
+                </div>
+                <div class="proto-cta__phones" aria-hidden="true">
+                  <div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-bienvenida.jpg" alt="" loading="lazy" width="618" height="1373" /></div>
+                  <div class="phone"><img class="phone__screen" src="../assets/img/viajemos/hifi-resultados.jpg" alt="" loading="lazy" width="618" height="1373" /></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 09 -->
+            <section class="case-section" id="abierto" aria-labelledby="t-abierto">
+              <p class="case-section__num mono">09</p>
+              <h2 class="case-section__title" id="t-abierto">Lo que queda <em>abierto</em></h2>
+              <p class="case-section__text">
+                <strong>Viabilidad.</strong>
+                Aun con el cobro en la app, la app necesita masa crítica: muchos conductores y pasajeros en la misma zona y horario. Y un grupo de WhatsApp de la facultad podría resolver lo mismo sin una app.
+              </p>
+              <p class="case-section__text">
+                <strong>Limitaciones y próximo paso.</strong>
+                El research es anterior al rediseño y no hubo pruebas con usuarios. El siguiente paso es un test: el plan ya está listo, y queda un hallazgo abierto para validar.
+              </p>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- ======================= SIGUIENTE PROYECTO ======================= -->
+      <section class="next-project on-stage" data-surface="stage" aria-label="Siguiente proyecto">
+        <div class="container">
+          <a class="next-project__link" href="fullescabio.html">
+            <span class="next-project__label mono">Siguiente proyecto — 01 / 06</span>
+            <span class="next-project__title"><span class="next-project__name">Fullescabio</span><span class="next-project__arrow" aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================= PIE DE LOS PROYECTOS ======================= -->
+    <footer class="site-footer footer-case on-stage" id="contacto" data-surface="stage" aria-labelledby="footer-case-title">
+      <div class="container">
+        <div class="footer-case__grid">
+          <div class="footer-case__intro">
+            <p class="footer-case__name" id="footer-case-title">Priscila Lera</p>
+            <p class="footer-case__role">UX/UI Designer · CABA, Argentina</p>
+            <p class="footer-case__status mono"><span class="footer-case__dot" aria-hidden="true"></span>Disponible · remoto / híbrido</p>
+          </div>
+
+          <div class="footer-case__col">
+            <p class="footer-case__key mono">Contacto</p>
+            <ul class="footer-case__list" role="list">
+              <li class="footer-case__copy-row">
+                <a class="footer-case__link" href="mailto:priscilamlera@gmail.com">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg><span>priscilamlera@gmail.com</span>
+                </a>
+                <button class="footer-case__copy mono" type="button" data-copy="priscilamlera@gmail.com">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg><span data-copy-label>Copiar</span>
+                </button>
+                <p class="visually-hidden" role="status" data-copy-status></p>
+              </li>
+              <li>
+                <a class="footer-case__link" href="https://wa.me/5491124548583" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg><span>WhatsApp</span><span class="footer-case__arrow" aria-hidden="true">↗</span>
+                  <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <nav class="footer-case__col" aria-labelledby="footer-case-perfiles">
+            <p class="footer-case__key mono" id="footer-case-perfiles">Perfiles</p>
+            <ul class="footer-case__list" role="list">
+              <li>
+                <a class="footer-case__link" href="https://www.linkedin.com/in/priscilalera" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg><span>LinkedIn</span><span class="footer-case__arrow" aria-hidden="true">↗</span>
+                  <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+                </a>
+              </li>
+              <li>
+                <a class="footer-case__link" href="https://github.com/priscilalera" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg><span>GitHub</span><span class="footer-case__arrow" aria-hidden="true">↗</span>
+                  <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="footer-case__col">
+            <p class="footer-case__key mono">Más</p>
+            <ul class="footer-case__list" role="list">
+              <li>
+                <a class="footer-case__link" href="../assets/priscila-lera-cv.pdf" download>
+                  <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg><span>Descargar CV <span class="mono footer-case__meta">PDF</span></span>
+                </a>
+              </li>
+              <li><a class="footer-case__link" href="index.html"><span>Todos los proyectos</span></a></li>
+              <li><a class="footer-case__link" href="../index.html#sobre-mi"><span>Sobre mí</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-case__bottom mono">
+          <p>© 2026 Priscila Lera</p>
+          <a class="link-arrow to-top" href="#contenido"><span class="link-arrow__label">Volver arriba</span><span class="to-top__icon" aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </footer>
+
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" /><path d="M8 10.5V16.5" /><circle cx="8" cy="7.6" r="0.4" /><path d="M11.5 16.5V10.5M11.5 13.2c0-1.7 1-2.7 2.4-2.7s2.4 1 2.4 2.7v3.3" /></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" /><path d="m3 7 7.9 5.3a2 2 0 0 0 2.2 0L21 7" /></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z" /><path d="M14 2.5V8h5.5M12 11.5v6M9.3 14.8 12 17.5l2.7-2.7" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5" /><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5" /></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.6 20.4l1.2-3.9a8.6 8.6 0 1 1 3.3 3.1z" /><path d="M9 8.6c.2-.5.6-.6.9-.6h.5l.9 2.1-.7.9a5.4 5.4 0 0 0 2.6 2.6l.9-.7 2.1.9v.5c0 .3-.1.7-.6.9-.7.4-1.8.3-3.2-.5a8 8 0 0 1-2.9-2.9C8.7 10.4 8.6 9.3 9 8.6z" /></symbol>
+    </svg>
+  </body>
+</html>

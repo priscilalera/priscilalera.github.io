@@ -543,6 +543,11 @@
   background: var(--c-rose);
 }
 
+/* Viajemos: azul noche de la marca del proyecto */
+.showcase--viajemos .showcase__bg {
+  background: #1B2A4E;
+}
+
 .showcase__phone {
   position: absolute;
   z-index: 2;
@@ -679,11 +684,6 @@
 
 .work .showcase--atalaya .zw-piece__inner {
   box-shadow: 0 24px 50px -24px rgb(0 0 0 / 0.35);
-}
-
-/* Plantilla de caso: cambiar por el color del proyecto */
-.showcase--plantilla .showcase__bg {
-  background: var(--c-line);
 }
 
 /* Centrada en el fondo, que empieza al 9 % del alto */

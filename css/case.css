@@ -201,7 +201,6 @@
 }
 .case-section__text + .case-section__text { margin-top: var(--space-m); }
 .case-section__text strong { color: var(--text); font-weight: var(--wt-sub); }
-
 .case-media { margin-top: var(--space-2xl); }
 .case-media figcaption { margin-top: var(--space-s); }
 
