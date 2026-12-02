@@ -273,6 +273,30 @@
 .text-select__box::after {
   background: var(--ui-fill);
   color: var(--c-ink);
+  /* Oculta en reposo para no tapar la línea de arriba (se ve al aparecer el párrafo y con el hover) */
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 200ms, transform 200ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .text-select:hover .text-select__box::after {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Se muestra un momento al aparecer el párrafo; «backwards» deja que el hover siga funcionando */
+@media (prefers-reduced-motion: no-preference) {
+  .js .statement.is-in .text-select__box::after {
+    animation: tag-peek 2.2s var(--ease-out) 1.4s backwards;
+  }
+}
+
+@keyframes tag-peek {
+  0%       { opacity: 0; transform: translateY(3px); }
+  12%, 78% { opacity: 1; transform: none; }
+  100%     { opacity: 0; transform: translateY(3px); }
 }
 
 :root .statement {

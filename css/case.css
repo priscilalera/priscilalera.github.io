@@ -32,7 +32,8 @@
 /* Mismo tratamiento que los nombres de proyecto de la home (Instrument Sans) */
 .case-hero__title {
   font-family: var(--font-display);
-  font-size: clamp(4rem, 1rem + 12vw, 12rem);
+  /* Mínimo 3.25rem: a 4rem, «Fullescabio» no entraba en pantallas de 320 px */
+  font-size: clamp(3.25rem, 1rem + 12vw, 12rem);
   font-weight: var(--wt-display);
   line-height: 0.88;
   letter-spacing: var(--track-xl);
@@ -424,11 +425,10 @@
   text-decoration: none;
 }
 .next-project__label { color: var(--text-muted); }
+/* Texto en línea (no flex): la flecha queda pegada a la última palabra
+   y no baja sola cuando el nombre es largo, como «Burger Company». */
 .next-project__title {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 0.3em;
+  display: block;
   font-family: var(--font-display);
   font-size: clamp(3.5rem, 1rem + 10vw, 10rem);
   font-weight: var(--wt-display);
@@ -436,11 +436,24 @@
   letter-spacing: var(--track-xl);
 }
 .next-project__arrow {
+  position: relative;
+  left: 0;
+  margin-left: 0.3em;
   color: var(--accent);
-  transition: transform var(--dur-slow) var(--ease-out);
+  transition: left var(--dur-slow) var(--ease-out);
 }
 .next-project__name { transition: color var(--dur-base); }
-.next-project__link:hover .next-project__arrow { transform: translateX(0.15em); }
+.next-project__link:hover .next-project__arrow { left: 0.15em; }
+/* En celular, la flecha puede bajar de línea: pegada a la palabra no entra */
+@media (max-width: 40rem) {
+  .next-project__title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 0.3em;
+  }
+  .next-project__arrow { margin-left: 0; }
+}
 .next-project__link:hover .next-project__name { color: var(--accent); }
 
 /* ---- Tema oscuro de Zombie Walk --------------------------------------- *

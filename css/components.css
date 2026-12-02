@@ -468,11 +468,12 @@
   max-width: 34ch;
 }
 
+/* Marco, esquinas y cámara en proporción al ancho: así no parece una cápsula cuando el celular es chico */
 .phone {
   position: relative;
   aspect-ratio: 9 / 19.5;
-  padding: 0.45rem;
-  border-radius: 2.1rem;
+  padding: clamp(0.2rem, 1.9%, 0.45rem);
+  border-radius: 14% / 6.46%;
   background: #101010;
   box-shadow: 0 0 0 1px rgb(255 255 255 / 0.06) inset,
     0 30px 60px -20px rgb(0 0 0 / 0.55),
@@ -482,11 +483,11 @@
 .phone::before {
   content: "";
   position: absolute;
-  top: 0.95rem;
+  top: 2.9%;
   left: 50%;
   z-index: 2;
   width: 26%;
-  height: 0.9rem;
+  height: 2.8%;
   background: #101010;
   border-radius: var(--radius-pill);
   transform: translateX(-50%);
@@ -497,7 +498,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  border-radius: 1.7rem;
+  border-radius: 12% / 5.4%;
   object-fit: cover;
   object-position: top;
   background: var(--c-white);
@@ -538,14 +539,14 @@
   transition: inset var(--dur-slow) var(--ease-out);
 }
 
-/* Fullescabio */
+/* Fullescabio: rojo bordó, derivado del rojo de la marca */
 .showcase--fullescabio .showcase__bg {
-  background: var(--c-rose);
+  background: #7F130C;
 }
 
-/* Viajemos: azul noche de la marca del proyecto */
+/* Viajemos: azul noche de la marca, apenas más claro para que se distinga el logo */
 .showcase--viajemos .showcase__bg {
-  background: #1B2A4E;
+  background: #26375F;
 }
 
 .showcase__phone {
@@ -579,9 +580,9 @@
   transition: transform var(--dur-slow) var(--ease-out);
 }
 
-/* Zombie Walk */
+/* Zombie Walk: casi negro, como el fondo del logo, para que resalten las letras en relieve */
 .showcase--zombie .showcase__bg {
-  background: var(--c-stage-2);
+  background: #181818;
   border: 1px solid var(--c-stage-line);
 }
 
@@ -631,13 +632,11 @@
   background: var(--c-rose-mist);
 }
 
-/* Celulares más separados entre sí que en Fullescabio */
-/* Los celulares ocupan la parte derecha de la tarjeta y dejan aire entre el logo y el primero */
-.showcase--calmi .showcase__phone--a { left: 29%; }
-.showcase--calmi .showcase__phone--b { left: 63%; }
+/* Celulares casi centrados, como en los otros proyectos, con aire entre el logo y el primero */
+.showcase--calmi .showcase__phone--a { left: 24%; }
+.showcase--calmi .showcase__phone--b { left: 58%; }
 @media (min-width: 60rem) {
-  .showcase--calmi .showcase__phone--a { left: 32%; }
-  .showcase--calmi .showcase__phone--b { left: 63%; }
+  .showcase--calmi .showcase__phone--a { left: 27%; }
 }
 
 /* El logo es un PNG transparente: va directo sobre el fondo, sin tarjeta ni sombra */

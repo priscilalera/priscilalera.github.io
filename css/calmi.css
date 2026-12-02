@@ -288,7 +288,7 @@ h3.cm-feature__title, h3.cm-result__title { font-family: var(--font-display); }
 .cm-ia__wide { grid-column: span 2; }
 .cm-ia li li { font-size: 0.875rem; }
 .cm-ia__subs { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: var(--space-m); }
-.cm-ia__sub { display: grid; gap: var(--space-xs); align-content: start; padding-left: var(--space-s); border-left: 1.5px dotted var(--accent); }
+.cm-ia__sub { display: grid; gap: var(--space-xs); align-content: start; padding-left: var(--space-s); border-left: 1.5px dotted var(--accent); min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 /* Etiqueta para las secciones que quedaron fuera del MVP */
 .cm-ia__tag {
   display: inline-block;
